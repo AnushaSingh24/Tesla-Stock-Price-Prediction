@@ -8,9 +8,7 @@ st.set_page_config(
     layout="wide"
 )
 
-# -------------------------
-# Tesla Logo
-# -------------------------
+
 
 st.image(
     "https://upload.wikimedia.org/wikipedia/commons/b/bd/Tesla_Motors.svg",
@@ -32,17 +30,13 @@ if uploaded_file is not None:
 
     df = pd.read_csv(uploaded_file)
 
-    # -------------------------
-    # Dataset Preview
-    # -------------------------
+    
 
     st.header("Dataset Preview")
 
     st.dataframe(df.head())
 
-    # -------------------------
-    # Dataset Information
-    # -------------------------
+
 
     st.header("Dataset Information")
 
@@ -53,9 +47,7 @@ if uploaded_file is not None:
 
     st.dataframe(df.isnull().sum())
 
-    # -------------------------
-    # Closing Price Trend
-    # -------------------------
+
 
     st.header("Closing Price Trend")
 
@@ -71,9 +63,7 @@ if uploaded_file is not None:
 
     st.pyplot(fig)
 
-    # -------------------------
-    # Candlestick Chart
-    # -------------------------
+
 
     if all(
         col in df.columns
@@ -116,9 +106,7 @@ if uploaded_file is not None:
             use_container_width=True
         )
 
-    # -------------------------
-    # Model Information
-    # -------------------------
+
 
     st.header("Model Information")
 
@@ -140,9 +128,7 @@ if uploaded_file is not None:
 
     st.write("• Close Price")
 
-    # -------------------------
-    # Forecast Section
-    # -------------------------
+
 
     st.header("Choose Forecast Days")
 
@@ -219,9 +205,7 @@ if uploaded_file is not None:
 
     st.dataframe(forecast_df)
 
-    # -------------------------
-    # Interactive Forecast Graph
-    # -------------------------
+
 
     st.subheader("Future Stock Forecast")
 
@@ -248,9 +232,7 @@ if uploaded_file is not None:
         use_container_width=True
     )
 
-    # -------------------------
-    # Actual vs Predicted Graph
-    # -------------------------
+
 
     st.header(
         "Actual vs Predicted Prices"
@@ -305,9 +287,7 @@ if uploaded_file is not None:
         use_container_width=True
     )
 
-    # -------------------------
-    # Model Comparison
-    # -------------------------
+
 
     st.header("Model Comparison Summary")
 
