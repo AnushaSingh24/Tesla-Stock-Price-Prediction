@@ -20,7 +20,7 @@ st.image(
 st.title("Tesla Stock Price Prediction")
 
 st.write(
-    "This app predicts Tesla stock closing price using Deep Learning models."
+    "This app predicts Tesla stock closing price and generates future price forecasts through Deep Learning."
 )
 
 uploaded_file = st.file_uploader(
